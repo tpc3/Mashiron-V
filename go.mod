@@ -6,14 +6,17 @@ require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/bwmarrin/discordgo v0.29.0
 	github.com/common-nighthawk/go-figure v0.0.0-20210622060536-734e95fb86be
-	github.com/dop251/goja v0.0.0-20260915173639-b3fa02110dbd
-	github.com/goccy/go-yaml v1.19.2
+	github.com/dop251/goja v0.0.0-20260603142423-5156047caf60
+	github.com/goccy/go-yaml v1.13.6
 )
 
 require (
 	github.com/dlclark/regexp2/v2 v2.8.0 // indirect
+	github.com/fatih/color v1.18.0 // indirect
 	github.com/go-sourcemap/sourcemap v2.1.4+incompatible // indirect
 	github.com/google/pprof v0.0.0-20260906184651-6331bc6350fe // indirect
+	github.com/mattn/go-colorable v0.1.13 // indirect
+	github.com/mattn/go-isatty v0.0.20 // indirect
 )
 
 require (
